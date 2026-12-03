@@ -1,0 +1,24 @@
+{
+    "dataset_records": 7043,
+    "original_features": 19,
+    "total_features": 23,
+    "training_records": 5634,
+    "testing_records": 1409,
+    "number_of_models": 7,
+    "selected_model": "CatBoost",
+    "optimal_threshold": 0.49,
+    "optuna_trials_per_model": 15,
+    "selected_model_test_metrics": {
+        "Model": "CatBoost",
+        "Threshold": 0.49,
+        "Accuracy": 0.7792760823278921,
+        "Balanced Accuracy": 0.7601087602366374,
+        "Precision": 0.5663157894736842,
+        "Recall": 0.7192513368983957,
+        "F1-Score": 0.6336866902237926,
+        "ROC-AUC": 0.8459389289312562,
+        "Average Precision": 0.6627506684546688,
+        "MCC": 0.4859266386061996,
+        "Training Time": 0.8075428009033203
+    }
+}

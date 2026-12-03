@@ -1,0 +1,3 @@
+Customer Profile,Predicted Churn Probability,Prediction
+New Customer,0.8309337875998315,Likely to Churn
+Long-Term Customer,0.1429771494662183,Not Likely to Churn
